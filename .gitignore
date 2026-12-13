@@ -1,2 +1,6 @@
 /.idea/
 /.vscode/
+
+# Vulnesis scan output and credentials
+.vulnesis/*
+!.vulnesis/workflow.yaml
